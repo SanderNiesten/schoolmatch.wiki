@@ -1,0 +1,2 @@
+### Instaleer cancan
+* http://codepany.com/blog/rails-5-user-accounts-with-3-types-of-roles-devise-rails_admin-cancancan/
