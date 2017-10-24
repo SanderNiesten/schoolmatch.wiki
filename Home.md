@@ -3,3 +3,8 @@
 * gem rails_admin: https://github.com/sferik/rails_admin
 * gem remotipart: https://github.com/leppert/remotipart
 * gem cancan: https://github.com/ryanb/cancan
+
+
+Round Robin 
+* http://code.rawlinson.us/2015/07/ruby-round-robin-scheduling.html   setting up the code
+* https://github.com/ssaunier/round_robin_tournament  --> gem
