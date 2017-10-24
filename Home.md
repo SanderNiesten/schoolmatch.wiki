@@ -8,3 +8,4 @@
 Round Robin 
 * http://code.rawlinson.us/2015/07/ruby-round-robin-scheduling.html   setting up the code
 * https://github.com/ssaunier/round_robin_tournament  --> gem
+* https://stackoverflow.com/questions/21998652/get-all-combinations-of-six-players --> ruby code 
